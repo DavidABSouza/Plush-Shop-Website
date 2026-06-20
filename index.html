@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Plush Mania</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<section id="cart-section" style="display:none;">
+    <h2>Carrinho</h2>
+    <div id="cart-items">
+        <p>O teu carrinho está vazio.</p>
+    </div>
+    <p><strong>Total: <span id="cart-total">€0,00</span></strong></p>
+    <button onclick="finalizarCompra()">Finalizar Compra</button>
+</section>
+
+<body>
+
+    <header>
+        <h1>Plush Mania!</h1>
+        <nav>
+            <h4 onclick="document.querySelector('.products-section').scrollIntoView({behavior: 'smooth'})">Produtos</h4>
+            <h4 onclick="document.querySelector('.about-section').scrollIntoView({behavior: 'smooth'})">Quem Somos</h4>
+            <h4 onclick="document.querySelector('.partners-section').scrollIntoView({behavior: 'smooth'})">Parceiros</h4>
+            <h4 id="Carrinho"  onclick="toggleCart()">Carrinho  (<span id="cart-count">0</span>)</h4>
+        </nav>
+    </header>
+
+    <section class="products-section">
+        <h2>Produtos</h2>
+        <div class="products-grid">
+            <div class="product-card">
+                <img src="Sans.png" alt="Peluche Sans">
+                <h3>Sans</h3>
+                <p>Piadas ruins que fazem tremer os ossos</p>
+                <p class="product-price">€36,00</p>
+                <button class="btn-buy" onclick="addToCart('Sans', 36)">Comprar</button>
+            </div>
+
+            <div class="product-card">
+                <img src="Niko.png" alt="Peluche Niko">
+                <h3>Niko</h3>
+                <p>Estranhamente, ele não é um gato</p>
+                <p class="product-price">€32,00</p>
+                <button class="btn-buy" onclick="addToCart('Niko', 32)">Comprar</button>
+            </div>
+
+            <div class="product-card">
+                <img src="Knight.png" alt="Peluche Knight">
+                <h3>Knight</h3>
+                <p>Tamanho não define força, aqui está a prova</p>
+                <p class="product-price">€32,00</p>
+                <button class="btn-buy" onclick="addToCart('Knight', 32)">Comprar</button>
+            </div>
+
+            <div class="product-card">
+                <img src="Astro.png" alt="Peluche Astro">
+                <h3>Astro</h3>
+                <p>Direto dos "Astros"</p>
+                <p class="product-price">€36,00</p>
+                <button class="btn-buy" onclick="addToCart('Astro', 36)">Comprar</button>
+            </div>
+
+            <div class="product-card">
+                <img src="Jevil.png" alt="Peluche Jevil">
+                <h3>Jevil</h3>
+                <p>Um caos, caos!!!</p>
+                <p class="product-price">€36,00</p>
+                <button class="btn-buy" onclick="addToCart('Jevil', 36)">Comprar</button>
+            </div>
+
+            <div class="product-card">
+                <img src="Bonnie.png" alt="Peluche Bonnie">
+                <h3>Bonnie</h3>
+                <p>Assim nem parece tão assustador...</p>
+                <p class="product-price">€32,00</p>
+                <button class="btn-buy" onclick="addToCart('Bonnie', 32)">Comprar</button>
+            </div>
+        </div>
+    </section>
+
+    <section class="about-section">
+        <div class="about-inner">
+            <h1>Quem Somos</h1>
+            <img src="PlushMania.png" alt="Logo Plush Mania">
+            <p>Plush Mania é uma loja dedicada a levar conforto, diversão e alegria através de peluches de qualidade. Oferecemos uma seleção especial de peluches para todas as idades, combinando fofura, carinho e imaginação em cada produto. 🧸✨</p>
+        </div>
+    </section>
+
+    <section class="partners-section">
+        <h1>Parceiros</h1>
+        <div class="partners-grid">
+            <img src="Undertale.png" alt="Undertale">
+            <img src="OneShot.png" alt="OneShot">
+            <img src="HollowKnight.png" alt="Hollow Knight">
+            <img src="Asobi.png" alt="Asobi">
+            <img src="Deltarune.png" alt="Deltarune">
+            <img src="FNAF.png" alt="FNAF">
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 Plush Mania — Todos os direitos reservados.</p>
+    </footer>
+
+    <script src="script.js">
+
+    </script>
+</body>
+</html>
